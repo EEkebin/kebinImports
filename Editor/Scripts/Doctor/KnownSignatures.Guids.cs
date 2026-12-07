@@ -82,6 +82,7 @@ namespace kebinImports
                 { "5c1de01cb46dc3f4f862f2bd7ea0fd15", new[] { "audiolink", "shader", "ThemeColorGrid" } },
                 { "90a58aec4b5146a6939684f0adc75ba3", new[] { "av3emulator", "script", "GestureManagerAv3Menu" } },
                 { "70803509c1e54a23bf0f4a227c4edf8c", new[] { "av3emulator", "script", "LyumaAv3Emulator" } },
+                { "8c9016ffa1abf94fd88179f15c280f15", new[] { "av3emulator", "script", "LyumaAv3EmulatorAvatarSelect" } },
                 { "8e742198ba224ba39857612167f4eed7", new[] { "av3emulator", "script", "LyumaAv3Menu" } },
                 { "754c8aa70fe54f1cb0c3a5cd881838cd", new[] { "av3emulator", "script", "LyumaAv3Osc" } },
                 { "1e3772f42e08485895a8b85e0eefc62e", new[] { "av3emulator", "script", "LyumaAv3Runtime" } },

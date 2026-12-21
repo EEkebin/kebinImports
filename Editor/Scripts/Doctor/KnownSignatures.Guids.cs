@@ -193,6 +193,7 @@ namespace kebinImports
                 { "762726b8618cac7419e39bdc2b572b3d", new[] { "modular-avatar", "script", "ModularAvatarMeshCutter" } },
                 { "560fdafd46c74b2db6422fdf0e7f2363", new[] { "modular-avatar", "script", "ModularAvatarMeshSettings" } },
                 { "4e6bb6a99e499d2489ccf296662fa3cd", new[] { "modular-avatar", "script", "ModularAvatarMoveTo" } },
+                { "cd2b9ca1994e4dfcb0745960305b0b5f", new[] { "modular-avatar", "script", "ModularAvatarNativeFT" } },
                 { "a162bb8ec7e24a5abcf457887f1df3fa", new[] { "modular-avatar", "script", "ModularAvatarObjectToggle" } },
                 { "1895bf16884f4064f8e9550e7493c205", new[] { "modular-avatar", "script", "ModularAvatarOutfitRoot" } },
                 { "a5bf908a199a4648845ebe2fd3b5a4bd", new[] { "modular-avatar", "script", "ModularAvatarPBBlocker" } },
